@@ -1,0 +1,12 @@
+target/
+*.class
+*.jar
+node_modules/
+dist/
+.vscode/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+*.log
+tmp/
